@@ -45,7 +45,9 @@ def page_footer():
   <div><span style="font-family:Georgia,serif;font-size:1.05rem;font-weight:600;color:#0b5394;">Gel Xplorer</span>
        <span style="color:#8295a7;">&nbsp;v{VERSION}</span></div>
   <div>Developed by Wing Shan Ko &nbsp;&middot;&nbsp; Singapore Institute of Technology</div>
-  <div style="color:#8295a7;">All data is processed locally; no information is sent to external servers</div>
+  <div style="color:#8295a7;">Local installation: files are processed on your computer.
+  Hosted version: uploaded files are sent to and processed on the hosted server.
+  Use the local installation for data that must remain on your computer.</div>
   <div style="max-width:52rem;margin:0.9rem auto 0;color:#8295a7;line-height:1.6;">
    If you use Gel Xplorer in your research, publications, or academic studies, please cite the following work: </div>
   <div style="max-width:52rem;margin:0.45rem auto 0.9rem;line-height:1.6;">
@@ -68,9 +70,9 @@ st.html("""<div style="background:linear-gradient(135deg,#0b5394 0%,#073763 100%
   <p style="color:#d6e4f5;margin:0.45rem 0 0;font-size:0.98rem;line-height:1.45;">
     Framework for apparent gelation temperature determination beyond conventional crossover analysis</p>
   <p style="color:#aec8e8;margin:0.8rem 0 0;font-size:0.88rem;line-height:1.55;">
-    A local, browser-based application that estimates the apparent gelation temperature from
+    A Python application with a browser-based interface that estimates the apparent gelation temperature from
     rheology temperature-ramp data &mdash; temperature (&deg;C), storage modulus (G') and loss
-    modulus (G"). Developed for high-throughput material characterisation, the tool provides a rapid, reproducible, and user-friendly workflow for assessing thermal gelation behaviour directly within the browser.</p>
+    modulus (G"). Developed for high-throughput material characterisation, the tool provides a browser-based workflow for assessing thermal gelation behaviour, with calculations performed in Python.</p>
 </div>""")
 st.markdown(f":blue-badge[:material/science: Rheology] "
             f":gray-badge[:material/device_thermostat: Apparent gelation temperature] "
