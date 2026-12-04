@@ -63,7 +63,7 @@ Temperature should generally rise through the data. Small measurement fluctuatio
 - **Moduli crossover temperature:** If present, this is shown separately and is not used to calculate the apparent gelation temperature.
 - **Figure:** Shows the moduli and second derivative of log10(G*). Figure customisation changes the appearance only; it does not change the reported result.
 - **Excel workbook:** Download the calculated data and summary for your datasets.
-- **Figure file:** Download the figure as PNG, SVG, PDF, or HTML. PNG, SVG, and PDF export use the pinned Kaleido 0.2.1 package, which bundles its rendering engine; a separate Chrome or Edge installation is not required.
+- **Figure file:** Download the figure as PNG, SVG, PDF, or HTML. 
 
 ## For troubleshooting
 
