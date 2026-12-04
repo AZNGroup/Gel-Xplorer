@@ -39,8 +39,6 @@ The hosted version requires no installation and can be accessed from any modern 
 
 Uploaded files are processed on Streamlit Community Cloud, not solely on your computer. Do not upload confidential data unless you are authorised to use that service.
 
-For maintainers: select Python 3.12 in the Streamlit Community Cloud deployment settings. The hosted Python version is managed there; it is not set by the repository's devcontainer configuration.
-
 ## Prepare your data
 
 Upload an Excel workbook (`.xlsx`) or a UTF-8 CSV file. Each worksheet or CSV should contain temperature ramp with:
