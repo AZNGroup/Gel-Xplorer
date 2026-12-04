@@ -13,12 +13,12 @@ The main program file is `app.py`. The interface runs in your web browser, while
 
 ## Requirements
 
-- **Python 3.12** is the recommended version for manuscript review and reproducible use.
+- **Python 3.12** is the recommended version for reproducible use.
 - A modern web browser is required for the interface. The supplied `Launch.cmd` launcher is for Windows.
 - The Python packages are pinned in `requirements.txt` and installed automatically by the Windows launcher.
 - An internet connection is required to download dependencies. The launcher also attempts to update installation tools and check/install the pinned packages on every launch.
 
-Newer Python versions may be compatible, provided that all pinned dependencies in `requirements.txt` support them, but compatibility has not been established and requires further testing. Use Python 3.12 for manuscript review.
+Newer Python versions may be compatible, provided that all pinned dependencies in `requirements.txt` support them, but compatibility has not been established and requires further testing.
 
 ## Start the app on Windows
 
@@ -39,7 +39,7 @@ The hosted version requires no installation and can be accessed from any modern 
 
 Uploaded files are processed on Streamlit Community Cloud, not solely on your computer. Do not upload confidential data unless you are authorised to use that service.
 
-For maintainers: select Python 3.12 in the Streamlit Community Cloud deployment settings for manuscript review. The hosted Python version is managed there; it is not set by the repository's devcontainer configuration.
+For maintainers: select Python 3.12 in the Streamlit Community Cloud deployment settings. The hosted Python version is managed there; it is not set by the repository's devcontainer configuration.
 
 ## Prepare your data
 
