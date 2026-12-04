@@ -72,7 +72,7 @@ The development of Gel Xplorer was supported by:
 
 The authors also acknowledge the Bezos Earth Fund for supporting the Bezos Centre for Sustainable Protein at the National University of Singapore (NUS), and the Good Food Institute.
 
-## Associated Publication
+## Publication
 
 If you use Gel Xplorer in your research, publications, or academic studies, please cite the following work:
 
